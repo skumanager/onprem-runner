@@ -1,6 +1,6 @@
 # Runner image for self-hosted GitHub Actions runners (Actions Runner Controller).
 # GitHub's official runner image plus the build tools listed in README.md. No secrets, no source code.
-FROM ghcr.io/actions/actions-runner:2.339.0
+FROM ghcr.io/actions/actions-runner:2.339.1
 
 USER root
 # gh comes from GitHub's own apt repository (Ubuntu's archive copy is years behind).
